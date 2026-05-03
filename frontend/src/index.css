@@ -1,0 +1,54 @@
+@import 'tailwindcss';
+
+body {
+  margin: 0;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .toast-enter {
+    animation: toast-in 0.22s ease-out both;
+  }
+
+  .msg-enter {
+    animation: msg-in 0.22s ease-out both;
+  }
+
+  .panel-resize {
+    transition: width 200ms ease-out, transform 200ms ease-out;
+  }
+
+  .drawer-backdrop {
+    animation: fade-only 0.2s ease-out both;
+  }
+}
+
+@keyframes toast-in {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes msg-in {
+  from {
+    opacity: 0;
+    transform: translateY(6px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes fade-only {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
